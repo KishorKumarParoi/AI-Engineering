@@ -88,5 +88,25 @@ temp/
 *.pem
 *.key
 *.crt
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
+**/credentials/
+credentials/
 *.env
+.env.test
 .env.*
+
+# Mobile build artifacts & nested local repos without upstream remotes
+*.aab
+*.apk
+*.ipa
+fitpulse-ai/mobile/
+
+# Local runtime SQLite databases & tailored company-specific resume drafts
+salon_bookings.db
+test_reminders.db
+*.sqlite3-journal
+resume_senior_dataops_rakuten.*
